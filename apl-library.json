@@ -1,20 +1,20 @@
 {
-  "name": "tslearn",
-  "package": "tslearn",
-  "version": "1.0.0",
-  "title": "مكتبة tslearn — مكتبة tslearn للغة APL للغة APL",
-  "description": "مكتبة tslearn للغة APL. كلمات عربية للغة APL تلف حزمة tslearn.",
-  "entry": "tslearn_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tslearn"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tslearn"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tslearn"
+ "name": "tslearn",
+ "package": "tslearn",
+ "version": "1.0.0",
+ "title": "مكتبة tslearn للغة APL",
+ "description": "مكتبة tslearn للغة APL. كلمات عربية للغة APL تلف حزمة tslearn.",
+ "entry": "tslearn_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tslearn"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tslearn"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tslearn"
 }
