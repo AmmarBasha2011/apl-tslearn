@@ -3,7 +3,7 @@
  "package": "tslearn",
  "version": "1.0.0",
  "title": "مكتبة tslearn للغة APL",
- "description": "مكتبة tslearn للغة APL. كلمات عربية للغة APL تلف حزمة tslearn.",
+ "description": "تعلّم آلي للسلاسل الزمنية بأسماء عربية: التجزيء والتصنيف.",
  "entry": "tslearn_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
